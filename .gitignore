@@ -85,8 +85,8 @@ AGENT.md
 # Windsurf
 .windsurfrules
 
-# Temporary uploads
-uploads/
+# Temporary uploads (root only — do not use bare uploads/ or Next.js /dashboard/uploads is ignored)
+/uploads/
 tmp/
 temp/
 
@@ -146,8 +146,8 @@ AGENT.md
 # Windsurf
 .windsurfrules
 
-# Temporary uploads
-uploads/
+# Temporary uploads (root only — do not use bare uploads/ or Next.js /dashboard/uploads is ignored)
+/uploads/
 tmp/
 temp/
 
